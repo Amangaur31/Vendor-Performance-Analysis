@@ -135,7 +135,7 @@ Interactive Power BI dashboard covering sales, purchases, margins, vendor health
 
 1. Clone the repo  
    ```bash
-   git clone https://github.com/eharshit/End-to-End-Vendor-Insights
+   git clone https://github.com/Amangaur31/Vendor-Performance-Analysis
    ```
 2. Install dependencies  
    ```bash
